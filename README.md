@@ -13,3 +13,6 @@ It provides:
 
 👉 100% client-side (no data uploaded), works directly in your browser.  
 Try it here: [https://formattx.com](https://formattx.com)
+
+## Useful Online Tool: Mini-Tools.uk JSON Formatter
+[Mini-Tools.uk JSON Formatter](https://mini-tools.uk/json) is a browser-side JSON formatter, validator, minifier and tree viewer for API debugging, config cleanup, documentation screenshots and quick JSON inspection.
